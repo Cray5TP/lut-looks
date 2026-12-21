@@ -1,0 +1,262 @@
+{
+ "machine": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD, 32 threads, numpy 2.4.6, Windows (CPU only)",
+ "identity": {
+  "trilinear": {
+   "max_abs_float": 0.0,
+   "max_levels_8bit": 0
+  },
+  "tetrahedral": {
+   "max_abs_float": 0.0,
+   "max_levels_8bit": 0
+  }
+ },
+ "cube_roundtrip_max_abs": 5.066394805908203e-07,
+ "ffmpeg_version": "ffmpeg version N-118175-g59258fb90e-20241227 Copyright (c) 2000-2024 the FFmpeg developers",
+ "vs_ffmpeg": {
+  "tetrahedral": [
+   {
+    "max_levels": 1,
+    "same_pct": 13.486842105263158,
+    "look": "warm_film",
+    "interp": "tetrahedral",
+    "mean": 0.2505958155285737,
+    "p99": 0.8234917430454488,
+    "max": 1.189357145386796
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 16.054459064327485,
+    "look": "teal_orange",
+    "interp": "tetrahedral",
+    "mean": 0.23109512332787843,
+    "p99": 0.7912494554990783,
+    "max": 1.0345612701765359
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 12.244152046783626,
+    "look": "faded_matte",
+    "interp": "tetrahedral",
+    "mean": 0.29506342331767854,
+    "p99": 0.9389899441820364,
+    "max": 1.1494579172336512
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 18.38450292397661,
+    "look": "bleach_bypass",
+    "interp": "tetrahedral",
+    "mean": 0.23592718095557158,
+    "p99": 0.6440271542703312,
+    "max": 1.0750928141583103
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 12.125365497076023,
+    "look": "cool_night",
+    "interp": "tetrahedral",
+    "mean": 0.290508434569982,
+    "p99": 0.8412056305735208,
+    "max": 1.0668438811695882
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 18.183479532163744,
+    "look": "golden_hour",
+    "interp": "tetrahedral",
+    "mean": 0.21363922439319136,
+    "p99": 0.7555148322068579,
+    "max": 1.1541226908504012
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 24.725877192982455,
+    "look": "vivid_pop",
+    "interp": "tetrahedral",
+    "mean": 0.18176286264640615,
+    "p99": 0.45536247681494657,
+    "max": 0.6652769532572352
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 17.077850877192983,
+    "look": "cross_process",
+    "interp": "tetrahedral",
+    "mean": 0.22477792844875197,
+    "p99": 0.7931088883045083,
+    "max": 1.064145159026588
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 14.364035087719298,
+    "look": "soft_pastel",
+    "interp": "tetrahedral",
+    "mean": 0.2634441920596636,
+    "p99": 0.9225065371929156,
+    "max": 1.1398760769428424
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 50.71271929824561,
+    "look": "mono_noir",
+    "interp": "tetrahedral",
+    "mean": 0.15284148899861108,
+    "p99": 0.3968952982801324,
+    "max": 0.39760899875096145
+   }
+  ],
+  "trilinear": [
+   {
+    "max_levels": 1,
+    "same_pct": 13.569078947368421,
+    "look": "warm_film",
+    "interp": "trilinear",
+    "mean": 0.25014334435407354,
+    "p99": 0.8234917430454488,
+    "max": 1.189357145386796
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 15.999634502923977,
+    "look": "teal_orange",
+    "interp": "trilinear",
+    "mean": 0.23134505412293044,
+    "p99": 0.7912494554990783,
+    "max": 1.0345612701765359
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 12.244152046783626,
+    "look": "faded_matte",
+    "interp": "trilinear",
+    "mean": 0.2951323899557252,
+    "p99": 0.9389899441820364,
+    "max": 1.1494579172336512
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 17.671783625730995,
+    "look": "bleach_bypass",
+    "interp": "trilinear",
+    "mean": 0.24201487880744113,
+    "p99": 0.6504472532811889,
+    "max": 1.0899899792392544
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 12.125365497076023,
+    "look": "cool_night",
+    "interp": "trilinear",
+    "mean": 0.2904861174240759,
+    "p99": 0.8412056305735208,
+    "max": 1.0668438811695882
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 18.110380116959064,
+    "look": "golden_hour",
+    "interp": "trilinear",
+    "mean": 0.21390770877497595,
+    "p99": 0.7555148322068579,
+    "max": 1.1541226908504012
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 23.346125730994153,
+    "look": "vivid_pop",
+    "interp": "trilinear",
+    "mean": 0.18619599729172484,
+    "p99": 0.45780094255218307,
+    "max": 0.8369571643045585
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 16.78545321637427,
+    "look": "cross_process",
+    "interp": "trilinear",
+    "mean": 0.22551845826633662,
+    "p99": 0.7931088883045083,
+    "max": 1.064145159026588
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 14.364035087719298,
+    "look": "soft_pastel",
+    "interp": "trilinear",
+    "mean": 0.26349498102548763,
+    "p99": 0.9225065371929156,
+    "max": 1.1398760769428424
+   },
+   {
+    "max_levels": 1,
+    "same_pct": 50.71271929824561,
+    "look": "mono_noir",
+    "interp": "trilinear",
+    "mean": 0.15284148899861108,
+    "p99": 0.3968952982801324,
+    "max": 0.39760899875096145
+   }
+  ]
+ },
+ "vs_ffmpeg_tetrahedral_summary": {
+  "mean_of_means": 0.23396556742463084,
+  "worst_p99": 0.9389899441820364,
+  "worst_max": 1.189357145386796,
+  "max_levels": 1,
+  "same_pct_mean": 19.735928362573098
+ },
+ "vs_ffmpeg_trilinear_summary": {
+  "mean_of_means": 0.23510804190213824,
+  "worst_p99": 0.9389899441820364,
+  "worst_max": 1.189357145386796,
+  "max_levels": 1,
+  "same_pct_mean": 19.492872807017545
+ },
+ "size_accuracy": {
+  "9_trilinear": {
+   "mean_dE": 0.1334611194041348,
+   "worst_p99_dE": 1.714470522736806
+  },
+  "9_tetrahedral": {
+   "mean_dE": 0.12793891015851477,
+   "worst_p99_dE": 1.6330301199342332
+  },
+  "17_trilinear": {
+   "mean_dE": 0.03250388677462061,
+   "worst_p99_dE": 0.7411692482489284
+  },
+  "17_tetrahedral": {
+   "mean_dE": 0.03213164327169398,
+   "worst_p99_dE": 0.7388944551622582
+  },
+  "33_trilinear": {
+   "mean_dE": 0.008624033218991158,
+   "worst_p99_dE": 0.20293200865821193
+  },
+  "33_tetrahedral": {
+   "mean_dE": 0.008576192059611682,
+   "worst_p99_dE": 0.16275774585332237
+  },
+  "65_trilinear": {
+   "mean_dE": 0.002233692602254413,
+   "worst_p99_dE": 0.050210711409136
+  },
+  "65_tetrahedral": {
+   "mean_dE": 0.002218434411670892,
+   "worst_p99_dE": 0.0647475226291316
+  }
+ },
+ "speed_4k_ms_numpy": {
+  "nearest": 328.1663000016124,
+  "trilinear": 4195.753500003775,
+  "tetrahedral": 2895.9510999993654
+ },
+ "speed_4k_ms_ffmpeg": {
+  "baseline_per_frame": 6.638178333378164,
+  "with_lut3d_per_frame": 17.692140000023453,
+  "lut3d_only": 11.05396166664529
+ },
+ "cube_bytes_17": 132725,
+ "cube_bytes_33": 970373,
+ "looks": 10
+}
